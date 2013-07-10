@@ -1,0 +1,3 @@
+Welcome to the ibus-libpinyin wiki!
+
+"ibus-libpinyin features":ibus-libpinyin-features
