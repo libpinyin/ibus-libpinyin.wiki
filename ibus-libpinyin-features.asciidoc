@@ -1,12 +1,23 @@
-=== Support pinyin auto correction
+= ibus-libpinyin features
 
-=== Support fuzzy pinyin
+== pinyin correction support
 
-=== Support fuzzy pinyin segment
+=== support common pinyin input correction, like "gn=>ng", "uei=>ui", "mg=>ng", "uen=>un", "iou=>iu", "ue=>ve", "on=>ong", "v=>u", etc.
 
-=== Support multiple dictionaries
+== fuzzy pinyin support
 
-=== i/u/v mode
-===== i. input Chinese digit or use lua script extension
-===== u. stroke input mode
-===== v. English input mode
+=== support fuzzy pinyin, like "c<=>ch", "z<=>zh", "s<=>sh", "l<=>n", "f<=>h", "l<=>r", "g<=>k", "an<=>ang", "en<=>eng", "in<=>ing", etc.
+
+== fuzzy pinyin segment support
+
+=== support common fuzzy pinyin segment, like "xian=>xi'an", "fa'nan=>fan'an", etc.
+
+== multiple dictionaries support
+
+=== support multiple internal dictionaries and import user dictionary.
+
+== i/u/v mode
+
+=== i. input Chinese digit or use lua script extension
+=== u. stroke input mode
+=== v. English input mode
