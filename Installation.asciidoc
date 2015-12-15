@@ -1,0 +1,34 @@
+== Installation
+
+=== ibus-libpinyin dependencies
+
+* ibus
+* libpinyin
+* sqlite3
+
+=== Build & Install libpinyin 
+Download libpinyin source from http://sourceforge.net/projects/libpinyin/files/libpinyin/[SourceForge]
+
+```
+ $ tar zxvf libpinyin-xx.tar.gz
+ $ cd libpinyin-xx
+ $ ./autogen.sh --prefix=/usr
+ $ make
+ $ sudo make install
+```
+
+* The 'xx' is a version number.
+
+=== Build & Install ibus-libpinyin
+Download ibus-libpinyin source from http://sourceforge.net/projects/libpinyin/files/ibus-libpinyin/[SourceForge]
+
+```
+ $ tar zxvf ibus-libpinyin-xx.tar.gz
+ $ cd ibus-libpinyin-xx
+ $ ./autogen.sh --prefix=/usr
+ $ make
+ $ sudo make install
+```
+
+* The 'xx' is a version number.
+* The '/usr' directory is ibus prefix directory.
