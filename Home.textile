@@ -3,3 +3,5 @@ Welcome to the ibus-libpinyin wiki!
 "ibus-libpinyin features":wiki/ibus-libpinyin-features
 
 "ibus-libpinyin 新特性":wiki/ibus-libpinyin-新特性
+
+"Installation":wiki/Installation
