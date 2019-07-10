@@ -12,7 +12,7 @@ Download libpinyin source from http://sourceforge.net/projects/libpinyin/files/l
 ```
  $ tar zxvf libpinyin-xx.tar.gz
  $ cd libpinyin-xx
- $ ./autogen.sh --prefix=/usr
+ $ ./configure --prefix=/usr
  $ make
  $ sudo make install
 ```
@@ -25,7 +25,7 @@ Download ibus-libpinyin source from http://sourceforge.net/projects/libpinyin/fi
 ```
  $ tar zxvf ibus-libpinyin-xx.tar.gz
  $ cd ibus-libpinyin-xx
- $ ./autogen.sh --prefix=/usr
+ $ ./configure --prefix=/usr
  $ make
  $ sudo make install
 ```
