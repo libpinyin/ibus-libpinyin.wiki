@@ -19,5 +19,15 @@
 == i/u/v minor mode for full pinyin input
 
 === i. input Chinese digit or use lua script extension
-=== u. stroke input mode
+=== u. table input mode
 === v. English input mode
+
+== I/U/V minor mode for double pinyin input
+
+=== I. input Chinese digit or use lua script extension
+=== U. table input mode
+=== V. English input mode
+
+== punctuation mode
+
+=== press ` key to use punctuation mode
