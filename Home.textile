@@ -5,3 +5,5 @@ Welcome to the ibus-libpinyin wiki!
 "ibus-libpinyin 新特性":wiki/ibus-libpinyin-新特性
 
 "Installation":wiki/Installation
+
+"TODO List for contributors":wiki/TODO-List-for-contributors
